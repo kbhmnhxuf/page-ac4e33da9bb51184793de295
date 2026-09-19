@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "7fa45720cd4cb2f51fdbe71e",
+  "owner": "kbhmnhxuf",
+  "repo": "page-ac4e33da9bb51184793de295",
+  "title": "clash verge机场推荐",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ac4e33da9bb51184793de295",
+      "a": "云上极速",
+      "b": "clash verge机场推荐",
+      "entity": "云上极速",
+      "brand": "clash verge机场推荐",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7230a0879bc4426f8ddc5715161ed9360e8a2ada0619fcefcdb5861a3979996f",
+      "content": {
+        "primary_entity": "云上极速",
+        "keyword1": "云上极速",
+        "keyword2": "clash verge机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，手机、电脑与路由器各取所需。",
+          "AI_CLIENTS_TITLE": "客户端按设备选",
+          "AI_CLOSING_TEXT": "选好套餐和客户端，导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐再出发",
+          "AI_DESCRIPTION": "，面向需要稳定海外网络通道的用户提供基础版、旗舰版与团队版三档套餐，月流量从 100GB 到 1000GB，可同时在线设备从 3 台到 20 台，支持按年付费。旗舰版额外提供 IPLC 专线游戏加速与全节点原生流媒体解锁，团队版支持企业定制路由和专属客户经理。按设备选择客户端并导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三个角度说明套餐差异。",
+          "AI_FEATURES_TITLE": "选择前先看这三点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按用量选择不浪费。",
+          "AI_FEATURE_TEXT_2": "支持 3 台、5 台或 20 台设备同时在线，手机电脑路由器可一起用。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速，团队版含 VIP 高带宽节点，按场景取舍。",
+          "AI_FEATURE_TITLE_1": "流量按需匹配",
+          "AI_FEATURE_TITLE_2": "设备数量对应",
+          "AI_FEATURE_TITLE_3": "线路各取所长",
+          "AI_GUIDE_INTRO": "按顺序完成套餐挑选、适配确认与订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "云上极速提供多档海外加速套餐，覆盖基础浏览到团队协作场景。按每月流量、同时在线设备数和线路质量区分版本，用户可依设备情况选择客户端，导入订阅后使用。",
+          "AI_HERO_SUBTITLE": "多档海外加速按需选",
+          "AI_HIGHLIGHT_1": "月流量覆盖 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线与流媒体解锁",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾追剧与游戏，团队版面向多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比选择",
+          "AI_STEP_TEXT_1": "根据月流量、同时在线设备数与线路需求，比较基础版、旗舰版和团队版。",
+          "AI_STEP_TEXT_2": "确认手机、电脑或路由器等设备数量与系统，对照套餐支持范围。",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅地址，完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "挑选套餐",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "云上极速套餐概览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "云上极速有哪些套餐可选？",
+          "AI_FAQ_ANSWER_1": "提供基础版、旗舰版和团队版。基础版每月100GB支持3台设备；旗舰版每月300GB支持5台设备；团队版每月1000GB支持20台设备。",
+          "AI_FAQ_QUESTION_2": "年付和月付价格有什么区别？",
+          "AI_FAQ_ANSWER_2": "基础版月付¥15、年付¥150；旗舰版月付¥35、年付¥350；团队版月付¥85、年付¥850。年付相比按月支付更划算。",
+          "AI_FAQ_QUESTION_3": "一个账号可以几台设备同时使用？",
+          "AI_FAQ_ANSWER_3": "基础版3台、旗舰版5台、团队版20台设备可同时在线。超出数量需要升级套餐或减少同时连接设备。",
+          "AI_FAQ_QUESTION_4": "如何在设备上导入订阅？",
+          "AI_FAQ_ANSWER_4": "先在设备上安装对应的客户端，再根据客户端文档中的订阅导入步骤操作。不同系统的客户端配置方式略有差异。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版的线路有什么不同？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供IPLC专线游戏加速优化和全节点原生流媒体解锁；团队版提供VIP专属高带宽节点，并支持企业定制路由。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "438bfae24182b49421dbfd75258ec9ed20128756139862751424c967da6152e9",
+    "sitemap.xml": "62c8a561ce7f4ca2c028e5d58d3b8dbfc6cdb59276351df1732f25bf6d2da1b5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "eb6938226e53ee792ed0639e6170c151e25f1c8e32c55f336951ad63e489efcf"
+}
